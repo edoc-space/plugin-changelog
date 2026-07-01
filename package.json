@@ -1,6 +1,6 @@
 {
   "name": "@edoc-space/plugin-changelog",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Changelog and release notes component for E-Doc MDX pages.",
   "license": "MIT",
   "private": false,
