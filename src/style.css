@@ -1,0 +1,113 @@
+.edoc-plugin-eyebrow {
+  margin: 0 0 4px;
+  color: var(--color-accent);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.edoc-changelog {
+  display: grid;
+  gap: var(--spacing-4);
+  margin: var(--spacing-6) 0;
+  padding: var(--spacing-5);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: var(--surface-panel);
+  box-shadow: var(--shadow-soft);
+}
+
+.edoc-changelog__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+}
+
+.edoc-changelog__header h2 {
+  margin: 0;
+}
+
+.edoc-changelog__entries {
+  display: grid;
+  gap: var(--spacing-3);
+}
+
+.edoc-changelog__entry {
+  display: grid;
+  gap: var(--spacing-2);
+  padding: var(--spacing-4);
+  border-left: 3px solid var(--color-mint);
+  background: var(--surface-panel-soft);
+}
+
+.edoc-changelog__entry h3,
+.edoc-changelog__entry p {
+  margin: 0;
+}
+
+.edoc-changelog__meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: var(--color-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.edoc-changelog__meta span {
+  color: var(--color-text);
+}
+
+.edoc-changelog__groups {
+  display: grid;
+  gap: var(--spacing-3);
+  margin-top: var(--spacing-2);
+}
+
+.edoc-changelog__group {
+  display: grid;
+  gap: 8px;
+}
+
+.edoc-changelog__group h4 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.edoc-changelog__group ul {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding-left: 18px;
+}
+
+.edoc-changelog__group li {
+  color: var(--color-muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.edoc-changelog__group a {
+  color: var(--color-text);
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.edoc-changelog__empty {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+.edoc-changelog__error {
+  margin: 0;
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-3);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
